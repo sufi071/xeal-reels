@@ -1,0 +1,11 @@
+{
+  "name": "xeal-reels",
+  "private": true,
+  "description": "Video libraries for making reels with Claude Code",
+  "dependencies": {
+    "@remotion/cli": "^4.0.548",
+    "gsap": "^3.15.1",
+    "remotion": "^4.0.548",
+    "three": "^0.187.0"
+  }
+}
