@@ -1,18 +1,66 @@
 {
   "extraKnownMarketplaces": {
     "alexgreensh-anidoodle": {
-      "source": { "source": "github", "repo": "alexgreensh/anidoodle" }
+      "source": {
+        "source": "github",
+        "repo": "alexgreensh/anidoodle"
+      }
     },
     "brag": {
-      "source": { "source": "github", "repo": "latent-spaces/brag" }
+      "source": {
+        "source": "github",
+        "repo": "latent-spaces/brag"
+      }
     },
     "lemolab": {
-      "source": { "source": "github", "repo": "lemomo-ai/lemo-opuscar" }
+      "source": {
+        "source": "github",
+        "repo": "lemomo-ai/lemo-opuscar"
+      }
+    },
+    "hyperframes": {
+      "source": {
+        "source": "github",
+        "repo": "heygen-com/hyperframes"
+      }
+    },
+    "taste-skill": {
+      "source": {
+        "source": "github",
+        "repo": "Leonxlnx/taste-skill"
+      }
+    },
+    "hallmark": {
+      "source": {
+        "source": "github",
+        "repo": "Nutlope/hallmark"
+      }
+    },
+    "impeccable": {
+      "source": {
+        "source": "github",
+        "repo": "pbakaus/impeccable"
+      }
+    },
+    "mcp-for-blender": {
+      "source": {
+        "source": "github",
+        "repo": "ahujasid/mcp-for-blender"
+      }
+    },
+    "open-design": {
+      "source": {
+        "source": "github",
+        "repo": "nexu-io/open-design"
+      }
     }
   },
   "enabledPlugins": {
     "anidoodle@alexgreensh-anidoodle": true,
     "brag@brag": true,
-    "lemo-opuscar@lemolab": true
+    "lemo-opuscar@lemolab": true,
+    "hyperframes@hyperframes": true,
+    "taste-skill@taste-skill": true,
+    "hallmark@hallmark": true
   }
 }
